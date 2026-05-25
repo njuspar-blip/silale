@@ -1,0 +1,13 @@
+Traški vištiena – Vercel diegimas
+==================================
+
+1. Išarchyvuokite ZIP arba įkelkite į GitHub → Vercel.
+2. Vercel nustatymai:
+   - Build Command: npm run build
+   - Framework: TanStack Start (arba Auto)
+   - Node.js: 22
+   - Output Directory: palikite tuščią
+3. NENAUDOKITE vercel.json su SPA rewrite – sukelia 404.
+4. Pirmas deploy: Redeploy be build cache.
+
+Lokaliai: npm install && npm run build
